@@ -143,14 +143,14 @@ var onlineCount = server.getOnlineCount()
 server.dispatchCommand('broadcast Hello ' + onlineCount + ' players!')
 ```
 
-> You can look at the **eu.mcdb.universal.IServer** class to see all its methods.
+> You can look at the **eu.mcdb.universal.ServerInterface** class to see all its methods.
 
 <br>
 
 ## `spicord`
 You can use this module to access the Spicord instance, this is the equivalent in java to **Spicord.getInstance()**
 
-> You can look at the **eu.mcdb.spicord.Spicord** class to see all its methods.
+> You can look at the **org.spicord.Spicord** class to see all its methods.
 
 <br>
 
